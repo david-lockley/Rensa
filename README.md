@@ -33,7 +33,9 @@ Refresh any open Vinted tabs after installation. To reproduce only the Firefox b
 
 You can download Rensa, build it locally, fork the source and send pull requests. Please leave out private data, API keys and listing photos when contributing.
 
-Rensa is [source-available](LICENSE). To publish a separate product based on Rensa, use your own name and artwork, make a substantive functional change and credit the project. Changing the branding alone does not qualify. See the [full terms](LICENSE) for details and exceptions.
+Rensa's original code, documentation and model contributions are licensed under the [Apache License 2.0](LICENSE). You can redistribute the code with or without changes under that license.
+
+The logo, extension icons and promotional artwork are licensed separately. If you publish your own extension, choose a distinct name and artwork. See the [name and artwork policy](TRADEMARKS.md).
 
 Third-party components retain their [original licenses](public/model-credits.txt).
 
