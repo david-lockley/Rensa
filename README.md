@@ -29,6 +29,14 @@ npm run test:production
 
 Refresh any open Vinted tabs after installation. To reproduce only the Firefox build from a clean checkout, run `npm run review:firefox`. This installs locked dependencies, verifies the model files, prepares the bundled runtime and builds the extension in `.output/firefox-mv2`.
 
+## License and contributions
+
+You can download Rensa, build it locally, fork the source and send pull requests. Please leave out private data, API keys and listing photos when contributing.
+
+Rensa is [source-available](LICENSE). To publish a separate product based on Rensa, use your own name and artwork, make a substantive functional change and credit the project. Changing the branding alone does not qualify. See the [full terms](LICENSE) for details and exceptions.
+
+Third-party components retain their [original licenses](public/model-credits.txt).
+
 ## Development builds
 
 Development and research modes include optional review tools that can save images locally or send a selected image to OpenAI using a developer-supplied key. These tools are excluded from the store builds. Use the production commands above for ordinary browsing.

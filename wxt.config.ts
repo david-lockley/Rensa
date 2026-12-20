@@ -33,6 +33,7 @@ export default defineConfig({
   }),
   hooks: {
     'build:publicAssets': (wxt, files) => {
+      files.push({ absoluteSrc: resolve('LICENSE'), relativeDest: 'LICENSE.txt' });
       if (isResearch(wxt.config.mode)) return;
       const releaseModel = wxt.config.mode === 'preview' ? models.openai_trace_v3.file : models.feed_224.file;
       const releaseAssets = files.filter(({ relativeDest }) => {

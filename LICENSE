@@ -1,0 +1,65 @@
+Rensa Source-Available License 1.0
+
+Copyright (c) 2026 Rensa contributors
+Official project: https://github.com/david-lockley/Rensa
+
+1. Scope
+
+This license covers the original code, documentation and model components
+in this repository to the extent that the Rensa copyright holders can
+license them. In this license, "Rensa" refers to that work. Third-party
+components keep their own licenses. See public/model-credits.txt and
+public/dinov2-license.txt in the source repository. Nothing here limits
+rights granted under those licenses or rights you have under applicable law.
+
+2. Use and contributions
+
+You may download, run, study, copy, test and modify Rensa for personal or
+internal use, including at work. You may create public source forks, share
+patches and submit contributions. Keep this license, the copyright notices
+and a link to the official project with copies you share. Clearly identify
+unofficial forks and describe any changes. You may retain the original
+branding in source forks and local builds for development and testing.
+
+3. Publishing a separate product
+
+You may distribute a product based on Rensa, free of charge or for payment,
+only if you meet all of the following conditions or obtain separate written
+permission from the relevant rights holders:
+
+- Your version makes a substantive functional change to the part derived
+  from Rensa, or integrates it into a product with a materially different
+  purpose. A change of name, icons, styling, language, packaging, version
+  number or code formatting alone, or in combination, is insufficient.
+- You use a distinct name, icons, artwork and store listing. Do not present
+  your version as official, endorsed by or affiliated with Rensa.
+- You include this license and the applicable copyright and third-party
+  notices, credit the official project and identify your changes.
+
+These conditions apply to distributing installable builds or offering the
+work as a separate product, including through an extension store or a
+download site. They apply equally to manual and automated copying, including
+copying or rewriting with AI tools. A source fork under section 2 does not
+grant permission to publish a duplicate product.
+
+4. Name and artwork
+
+No permission is granted to use the Rensa name, logo, extension icons or
+promotional artwork as branding for another product. You may use the name
+to credit the project, link to it or describe compatibility truthfully.
+You may share screenshots and the logo to discuss or recommend the official
+extension. Section 2 also permits use for development and testing.
+
+5. Contributions and limitations
+
+If you intentionally submit a contribution for inclusion in the official
+project, you retain your copyright and grant the project maintainers a
+non-exclusive, worldwide, royalty-free, perpetual license to use, modify,
+reproduce and distribute it as part of the official project, including
+official builds under the Rensa name, and to license it under these terms.
+You must have the right to make this grant.
+
+All other rights are reserved. These terms do not restrict independent
+implementations of the same idea that do not copy protected material.
+Rensa is provided as is, without warranties. To the extent permitted by
+law, the authors are not liable for damages arising from its use.
