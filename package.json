@@ -1,0 +1,42 @@
+{
+  "name": "rensa-vinted",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build -b firefox",
+    "review:firefox": "npm ci --no-audit --no-fund && npm run build:firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip -b firefox",
+    "precheck": "wxt prepare",
+    "check": "tsc --noEmit",
+    "predev": "node scripts/prepare-synthid.mjs",
+    "predev:firefox": "node scripts/prepare-synthid.mjs",
+    "prebuild": "node scripts/prepare-synthid.mjs",
+    "prebuild:firefox": "node scripts/prepare-synthid.mjs",
+    "prezip": "node scripts/prepare-synthid.mjs",
+    "prezip:firefox": "node scripts/prepare-synthid.mjs",
+    "test:thumbnails": "node scripts/test-thumbnail-capture.mjs",
+    "test:local": "node scripts/test-local-model.mjs",
+    "test:production": "node scripts/check-production.mjs && web-ext lint --source-dir .output/firefox-mv2 --warnings-as-errors",
+    "test:reviews": "node scripts/test-reviews.mjs",
+    "build:research": "wxt build --mode research",
+    "prebuild:research": "node scripts/prepare-synthid.mjs",
+    "build:research:firefox": "wxt build --mode research -b firefox",
+    "prebuild:research:firefox": "node scripts/prepare-synthid.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "web-ext": "^10.8.0",
+    "wxt": "^0.21.5"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  }
+}

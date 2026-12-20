@@ -1,0 +1,14 @@
+{
+  "id": "feed_224",
+  "sha256": "9adb64e098781d195b995ab68bcbe21331238219bb69499bddb8a2ec7840769e",
+  "bytes": 23241020,
+  "input": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "threshold": 0.778,
+  "note": "Local visual classification of Vinted covers. Scores are uncalibrated.",
+  "backbone": "DINOv2 ViT-S/14 with a linear classifier trained on Vinted reviews."
+}

@@ -1,0 +1,61 @@
+{
+  "openai_trace": {
+    "label": "V1 · Original (4.3 MB)",
+    "version": "0db46ba2728ecfaf9ec0c172f73d0c55b1d3dd40ef30341f306d06c5288ce6a1",
+    "file": "models/openai-trace/model.onnx",
+    "source": "../models/fingerprint/openai-trace-mobilenet-v1/model.onnx",
+    "preprocess": "paired160",
+    "inputName": "pixels",
+    "shape": [
+      1,
+      6,
+      160,
+      160
+    ],
+    "outputName": "openai_logit",
+    "defaultThreshold": 0.811
+  },
+  "openai_trace_v2": {
+    "label": "V2 · Review-trained (4.3 MB)",
+    "version": "297fca953fb7bbbbfb1ea5c478a04760f034e3218ce2d70575d0354f3d81c681",
+    "file": "models/openai-trace-v2/model.onnx",
+    "source": "../models/fingerprint/openai-trace-mobilenet-v2/updates/2026-11-21-r1/model.onnx",
+    "preprocess": "paired160",
+    "inputName": "pixels",
+    "shape": [
+      1,
+      6,
+      160,
+      160
+    ],
+    "outputName": "openai_logit",
+    "defaultThreshold": 0.811
+  },
+  "openai_trace_v3": {
+    "label": "V3 · Book and text retrained (3.7 MB)",
+    "version": "3ff1dbfd56db6344996f6b1ee767c13f0675c839cceb4f1778ec22030457c0fb",
+    "file": "models/openai-trace-v3/model.onnx",
+    "source": "../models/fingerprint/openai-trace-mobilenet-v3/updates/2026-11-22-release/model.onnx",
+    "preprocess": "paired160",
+    "inputName": "pixels",
+    "shape": [
+      1,
+      6,
+      160,
+      160
+    ],
+    "outputName": "openai_logit",
+    "defaultThreshold": 0.811
+  },
+  "feed_224": {
+    "label": "DINO · Accurate",
+    "version": "9adb64e098781d195b995ab68bcbe21331238219bb69499bddb8a2ec7840769e",
+    "file": "models/feed-224/model.onnx",
+    "source": "../models/fingerprint/vinted-dino-2026-12-20/224/model.onnx",
+    "preprocess": "overview",
+    "inputName": "pixels",
+    "shape": [1, 3, 224, 224],
+    "outputName": "image_logit",
+    "defaultThreshold": 0.778
+  }
+}

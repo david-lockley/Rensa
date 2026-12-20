@@ -1,0 +1,14 @@
+{
+  "id": "openai_trace_v2",
+  "sha256": "297fca953fb7bbbbfb1ea5c478a04760f034e3218ce2d70575d0354f3d81c681",
+  "bytes": 4314105,
+  "input": [
+    1,
+    6,
+    160,
+    160
+  ],
+  "threshold": 0.811,
+  "note": "Experimental OpenAI-origin classifier. Not an official SynthID decoder.",
+  "backbone": "ImageNet-pretrained MobileNetV3-Small from torchvision; fine-tuned locally."
+}

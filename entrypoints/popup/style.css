@@ -1,0 +1,172 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --text: #1e1e1e;
+  --heading: #282828;
+  --muted: #595959;
+  --rule: #808080;
+  --control-border: #d9d9d9;
+  --hover: #f5f5f5;
+  --switch-off: #c4c4c7;
+  --switch-on: #44b0c1;
+  --focus: #167481;
+  font: 14px/1.45 Inter, Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #232323;
+    --text: #f1f1f1;
+    --heading: #f5f5f5;
+    --muted: #bcbcbc;
+    --rule: #777;
+    --control-border: #626262;
+    --hover: #333;
+    --switch-off: #626265;
+    --focus: #44b0c1;
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { width: 330px; margin: 0; background: var(--paper); color: var(--text); }
+.popup { padding: 18px 18px 14px; }
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 11px;
+  border-bottom: 1px solid var(--rule);
+}
+
+h1 { margin: 0; color: var(--heading); font-size: 25px; font-weight: 400; }
+
+.close {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: 4px;
+  padding: 0;
+  background: transparent;
+  color: var(--heading);
+  cursor: pointer;
+}
+
+.close::before, .close::after {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 6px;
+  width: 20px;
+  height: 2px;
+  border-radius: 1px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+.close::after { transform: rotate(-45deg); }
+.close:hover { background: var(--hover); }
+
+fieldset { min-width: 0; margin: 5px 0 0; padding: 0; border: 0; }
+.row, .settings summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 53px;
+  padding: 8px 14px;
+  gap: 12px;
+}
+
+.row input[type=checkbox] {
+  appearance: none;
+  position: relative;
+  flex: none;
+  width: 52px;
+  height: 23px;
+  margin: 0;
+  border-radius: 999px;
+  background: var(--switch-off);
+  cursor: pointer;
+}
+
+.row input[type=checkbox]::after {
+  content: '';
+  position: absolute;
+  inset: 2px auto 2px 2px;
+  width: 30px;
+  border-radius: inherit;
+  background: #fff;
+}
+.row input[type=checkbox]:checked { background: var(--switch-on); }
+.row input[type=checkbox]:checked::after { transform: translateX(18px); }
+
+.select-control { position: relative; }
+.select-control::after, .settings summary::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.select-control::after {
+  position: absolute;
+  top: calc(50% - 3px);
+  right: 12px;
+  pointer-events: none;
+}
+
+select {
+  appearance: none;
+  max-width: 158px;
+  padding: 6px 29px 6px 10px;
+  border: 1px solid var(--control-border);
+  border-radius: 7px;
+  background: var(--paper);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+select:hover { background: var(--hover); }
+
+.settings summary { cursor: pointer; list-style: none; }
+.settings summary::-webkit-details-marker { display: none; }
+.settings[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.settings summary span { margin-left: auto; color: var(--muted); font-variant-numeric: tabular-nums; }
+.settings[open] summary span { visibility: hidden; }
+
+.threshold-row { display: flex; align-items: center; gap: 10px; margin: 0 14px; }
+.threshold-row input { flex: 1; min-width: 0; margin: 0; accent-color: var(--switch-on); }
+output { min-width: 4em; text-align: right; font-variant-numeric: tabular-nums; }
+.explain, .setup p, .status { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+.settings .explain { margin-inline: 14px; }
+.reset {
+  margin: 8px 14px 4px;
+  padding: 3px 0;
+  background: transparent;
+  border: 0;
+  color: var(--focus);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.reset:hover { text-decoration: underline; }
+.status { overflow-wrap: anywhere; }
+.status:empty { display: none; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+.setup, .capture { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--control-border); font-size: 12px; }
+.setup summary { cursor: pointer; }
+.setup label { display: block; margin-top: 10px; }
+.key-row { display: flex; gap: 6px; }
+.key-row input { min-width: 0; flex: 1; padding: 6px; border: 1px solid var(--control-border); border-radius: 5px; }
+.key-row button, #save-thumbnails {
+  padding: 6px 10px;
+  border: 1px solid var(--control-border);
+  border-radius: 5px;
+  background: var(--paper);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}

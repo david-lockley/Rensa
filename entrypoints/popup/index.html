@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rensa</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="popup">
+    <header>
+      <h1>Rensa</h1>
+      <button id="close" class="close" type="button" aria-label="Close"></button>
+    </header>
+    <fieldset id="controls" disabled>
+      <label class="row" for="automatic">
+        <span>Turn on Rensa</span>
+        <input id="automatic" type="checkbox" role="switch">
+      </label>
+      <label class="row" for="action">
+        <span>When flagged</span>
+        <span class="select-control">
+          <select id="action">
+            <option value="hide">Hide listing</option>
+            <option value="mark">Mark cover</option>
+          </select>
+        </span>
+      </label>
+      <label class="row" id="model-row" for="local-model" hidden>
+        <span>Detector model</span>
+        <span class="select-control"><select id="local-model"></select></span>
+      </label>
+      <details class="settings">
+        <summary>Detection threshold <span id="threshold-summary" aria-hidden="true">77.8%</span></summary>
+        <div class="threshold-row">
+          <input id="threshold" aria-label="Detection threshold" type="range" min="0.05" max="0.99" step="0.001" value="0.778">
+          <output id="threshold-value" for="threshold">77.8%</output>
+        </div>
+        <p class="explain">Raise the threshold to flag fewer covers. Rensa can make mistakes.</p>
+        <button type="button" class="reset" id="reset-threshold">Reset to default</button>
+      </details>
+    </fieldset>
+    <p id="status" class="status" role="status"></p>
+  </main>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

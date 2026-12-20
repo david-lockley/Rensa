@@ -1,0 +1,85 @@
+.rensa-hidden {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+.rensa-image-box { position: relative !important; }
+.rensa-overlay {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 2 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: end !important;
+  padding: 12px !important;
+  border-radius: inherit !important;
+  background: linear-gradient(transparent 50%, rgba(14, 39, 42, .46)) !important;
+  pointer-events: none !important;
+}
+.rensa-overlay span {
+  border: 1px solid rgba(255, 255, 255, .22) !important;
+  border-radius: 999px !important;
+  padding: 6px 10px !important;
+  background: #173c3e !important;
+  color: white !important;
+  white-space: nowrap !important;
+  font: 600 12px/1.15 system-ui, sans-serif !important;
+}
+.rensa-before-buy {
+  margin: 14px 0 !important;
+  padding: 14px !important;
+  border: 1px solid #c4dde0 !important;
+  border-radius: 9px !important;
+  background: #f5fbfc !important;
+  color: #193b40 !important;
+  font: 14px/1.4 Arial, sans-serif !important;
+}
+.rensa-before-buy-heading {
+  width: 100% !important;
+  border: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+  text-align: left !important;
+  font: 700 16px/1.4 Arial, sans-serif !important;
+  cursor: pointer !important;
+}
+.rensa-before-buy-heading::after { content: '⌄'; float: right; }
+.rensa-before-buy-heading[aria-expanded="true"]::after { content: '⌃'; }
+.rensa-before-buy-body { padding-top: 12px !important; }
+.rensa-before-buy-body[hidden] { display: none !important; }
+.rensa-before-buy-body p { margin: 0 0 10px !important; }
+.rensa-before-buy-check {
+  border: 0 !important;
+  border-radius: 5px !important;
+  padding: 9px 12px !important;
+  background: #228b9b !important;
+  color: #fff !important;
+  font: 600 14px/1.3 Arial, sans-serif !important;
+  cursor: pointer !important;
+}
+.rensa-before-buy-check:disabled { opacity: .6 !important; cursor: wait !important; }
+.rensa-before-buy-result { margin-top: 10px !important; }
+
+.rensa-review {
+  position: absolute !important; top: 7px !important; left: 7px !important; right: 7px !important; z-index: 4 !important;
+  visibility: visible !important; pointer-events: none !important;
+  color: #193b40 !important; font: 12px/1.4 Arial, sans-serif !important; text-align: left !important;
+}
+.rensa-review button {
+  border: 1px solid #bdd5d8 !important; border-radius: 6px !important;
+  background: #fff !important; color: #193b40 !important; padding: 5px 8px !important;
+  font: 600 12px/1.4 Arial, sans-serif !important; cursor: pointer !important; pointer-events: auto !important;
+}
+.rensa-review button:disabled { opacity: .6 !important; cursor: wait !important; }
+.rensa-review button:focus-visible { outline: 2px solid #228b9b !important; outline-offset: 2px !important; }
+.rensa-review-panel {
+  margin-top: 5px !important; padding: 10px !important; width: auto !important; max-width: 280px !important; box-sizing: border-box !important; pointer-events: auto !important;
+  background: #fff !important; border: 1px solid #bdd5d8 !important; border-radius: 8px !important;
+  box-shadow: 0 3px 16px #0003 !important; white-space: normal !important;
+}
+.rensa-review-panel[hidden] { display: none !important; }
+.rensa-review-panel p { margin: 0 0 8px !important; color: inherit !important; font: inherit !important; }
+.rensa-review-actions { display: flex !important; flex-wrap: wrap !important; gap: 5px !important; margin-bottom: 8px !important; }
+.rensa-review .rensa-review-status { font-weight: 400 !important; overflow-wrap: anywhere !important; }
+.rensa-hidden.rensa-review-reveal { visibility: visible !important; pointer-events: auto !important; }
+.rensa-review-reveal .rensa-overlay { display: none !important; }
